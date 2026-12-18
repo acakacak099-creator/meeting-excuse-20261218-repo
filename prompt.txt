@@ -1,0 +1,4 @@
+Build a fresh entry for the make.fun bounty "The Funniest Excuse for Missing
+a Meeting": a program that writes one English sentence of at most 20 words —
+the funniest excuse an employee could actually say to their boss after
+forgetting an important meeting — to /output/entry.txt.
